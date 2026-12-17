@@ -1,0 +1,73 @@
+{
+  "python": "3.11.15",
+  "packages": {
+    "matplotlib": "3.10.9",
+    "numpy": "2.4.4",
+    "Pillow": "12.2.0",
+    "contourpy": "1.3.3",
+    "cycler": "0.12.1",
+    "fonttools": "4.63.0",
+    "kiwisolver": "1.5.0",
+    "packaging": "26.2",
+    "pyparsing": "3.3.2",
+    "python-dateutil": "2.9.0.post0",
+    "six": "1.17.0"
+  },
+  "fonts": {
+    "times.ttf": "43a890795ad133d73568d169a35924f40416be8a6950a1a03263052ec8e95b8a",
+    "timesbd.ttf": "56735cfcb1d3feac66d5d9bb446c8598e522dc03c54923943899217c227bdfab",
+    "timesi.ttf": "f3a1bbc53e7c3c21262f033c4d73a55a990952cbd4644ea42cb9f0c4c4640e40",
+    "timesbi.ttf": "914ae3beb26a5948dbf67d87a7f86f10abe9407d420fa6a448f974e41d0f3727"
+  },
+  "figures": {
+    "Fig2": {
+      "png": "8e8f8ec7c9ff483dbb32bf0fc72e27f6d655fe2b06108a7541f410cf09ca6c71",
+      "pdf": "84df77ac55f265c0321bb0b660999b2bf78dd81de4fdeb841cb90a27e0146cff",
+      "width": 3720,
+      "height": 1434,
+      "rgba": "ac210a9a92932d2e871bd9ce8f7b086c19ecd8dba2ec8385f2eb87cf085ebd8d"
+    },
+    "Fig3": {
+      "png": "757b8ea17acc10fd0c27ff6867aac164c284e5ec2c955fa0c68cbe47f5593418",
+      "pdf": "90d3638bc33d363de83c46acf0e4b463ba95a8bcb8d6a8c2b633682adc9fade2",
+      "width": 3720,
+      "height": 4602,
+      "rgba": "49b9d8103a5a418caaef8fb1f2370a11e5dc3c72dd072c6a81455d6acfdc2509"
+    },
+    "Fig4": {
+      "png": "ba3c69f9d11b7d7bc3b276779e3eadcfaf183b4df52dab5723506e7241098302",
+      "pdf": "bb0a6db16514113acbebe6fe2778b9bacf1b41a5348fa75a2c3b05ae819a6c99",
+      "width": 3720,
+      "height": 1536,
+      "rgba": "6ddda82b17a54ad9e9eadf882422672aaadb1766bc9c385d7bec7abab1d74751"
+    },
+    "Fig5": {
+      "png": "b5a80eae61e1fc2b29fed7743d5e28cf0fb99f199c0bddf7fb52a15890039c26",
+      "pdf": "027061fa581eb0028a1fa303b7d91731e5b414d1d57b653aa1118b257fcae544",
+      "width": 3720,
+      "height": 1950,
+      "rgba": "1b0f9869102d7a212ded29755f72abee590c748d53826cebcd4082455d7f550c"
+    },
+    "Fig6": {
+      "png": "ab20dcf5471384458923159ce4b15f29b977f40d30c660a0cc57f603a40735c6",
+      "pdf": "8e63121e1bf87d9d82066a47f6a857e7492c745071f2aef2ecb40deccc8ca788",
+      "width": 3720,
+      "height": 2735,
+      "rgba": "3144f404e97d1619a0d7a3795c71c376ce6b2fddf8eca59588464f6a09630ac4"
+    },
+    "Fig7": {
+      "png": "0f6e9475ae636baffe2f3cd94941e0ac9119d05a2c8f058b98272f7ee3eefe7b",
+      "pdf": "190ebeee64ad25f37f75b513aa11b7987d458ee723c183bd8c2ca5bb01f24ca1",
+      "width": 3720,
+      "height": 2703,
+      "rgba": "b141aa9dfffd5e543a135b7b48b07837946695c170c2d481fa70bf2ca11cfe2e"
+    },
+    "Fig8": {
+      "png": "4f2a1d8648a3cdf9fd7adb9653b7198924b510249f154f7b0d3f73d54538e2d5",
+      "pdf": "c35ee8371a3ddc13e2d10e884626421d2ad7af297923f516b6db33cb1b2dd846",
+      "width": 3720,
+      "height": 1644,
+      "rgba": "750932d9f8988bb0cc5354dc2eafcaa85277cc6c99952d64f6495531fe8103d4"
+    }
+  }
+}

@@ -1,0 +1,1311 @@
+{
+  "Fig2": {
+    "axes": 2,
+    "image_layers": 0,
+    "lines": 23,
+    "collections": 0,
+    "patches": 2,
+    "text_objects": 66,
+    "limits": [
+      {
+        "x": [
+          0.84,
+          4.16
+        ],
+        "y": [
+          3.5,
+          -0.5
+        ],
+        "xscale": "linear",
+        "yscale": "linear",
+        "xticks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "yticks": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "x": [
+          0.84,
+          5.16
+        ],
+        "y": [
+          4.5,
+          -0.5
+        ],
+        "xscale": "linear",
+        "yscale": "linear",
+        "xticks": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "yticks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "display_checks": [
+      {
+        "x_pt_per_unit_or_decade": 32.687999999999995,
+        "x_labels": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "x_spacing_pt": [
+          32.688,
+          32.688,
+          32.688
+        ],
+        "y_pt_per_unit_or_decade": 21.420000000000012,
+        "y_labels": [
+          "SPGCF",
+          "LSGNN",
+          "GPFN",
+          "Dir-GNN"
+        ],
+        "y_spacing_pt": [
+          21.42,
+          21.42,
+          21.42
+        ]
+      },
+      {
+        "x_pt_per_unit_or_decade": 32.688000000000045,
+        "x_labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "x_spacing_pt": [
+          32.688,
+          32.688,
+          32.688,
+          32.688
+        ],
+        "y_pt_per_unit_or_decade": 17.136000000000006,
+        "y_labels": [
+          "SPGCF",
+          "LSGNN",
+          "GCN",
+          "GAT",
+          "MLP"
+        ],
+        "y_spacing_pt": [
+          17.136,
+          17.136,
+          17.136,
+          17.136
+        ]
+      }
+    ],
+    "png_sha256": "8e8f8ec7c9ff483dbb32bf0fc72e27f6d655fe2b06108a7541f410cf09ca6c71",
+    "png_identical": true,
+    "pdf_sha256": "84df77ac55f265c0321bb0b660999b2bf78dd81de4fdeb841cb90a27e0146cff",
+    "pdf_identical": true,
+    "embedded": "word/media/image2.png"
+  },
+  "Fig3": {
+    "axes": 2,
+    "image_layers": 0,
+    "lines": 185,
+    "collections": 59,
+    "patches": 3,
+    "text_objects": 136,
+    "limits": [
+      {
+        "x": [
+          -5.0,
+          40.0
+        ],
+        "y": [
+          32.5,
+          -0.5
+        ],
+        "xscale": "linear",
+        "yscale": "linear",
+        "xticks": [
+          -5,
+          0,
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35,
+          40
+        ],
+        "yticks": []
+      },
+      {
+        "x": [
+          -2.0,
+          5.0
+        ],
+        "y": [
+          32.5,
+          -0.5
+        ],
+        "xscale": "linear",
+        "yscale": "linear",
+        "xticks": [
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "yticks": []
+      }
+    ],
+    "display_checks": [
+      {
+        "x_pt_per_unit_or_decade": 2.3839999999999995,
+        "x_labels": [
+          "\u22125",
+          "0",
+          "5",
+          "10",
+          "15",
+          "20",
+          "25",
+          "30",
+          "35",
+          "40"
+        ],
+        "x_spacing_pt": [
+          11.92,
+          11.92,
+          11.92,
+          11.92,
+          11.92,
+          11.92,
+          11.92,
+          11.92,
+          11.92
+        ],
+        "y_labels": [],
+        "y_spacing_pt": []
+      },
+      {
+        "x_pt_per_unit_or_decade": 15.53142857142858,
+        "x_labels": [
+          "\u22122",
+          "\u22121",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "x_spacing_pt": [
+          15.53143,
+          15.53143,
+          15.53143,
+          15.53143,
+          15.53143,
+          15.53143,
+          15.53143
+        ],
+        "y_labels": [],
+        "y_spacing_pt": []
+      }
+    ],
+    "png_sha256": "757b8ea17acc10fd0c27ff6867aac164c284e5ec2c955fa0c68cbe47f5593418",
+    "png_identical": true,
+    "pdf_sha256": "90d3638bc33d363de83c46acf0e4b463ba95a8bcb8d6a8c2b633682adc9fade2",
+    "pdf_identical": true,
+    "embedded": "word/media/image3.png"
+  },
+  "Fig4": {
+    "axes": 3,
+    "image_layers": 0,
+    "lines": 6,
+    "collections": 0,
+    "patches": 0,
+    "text_objects": 91,
+    "limits": [
+      {
+        "x": [
+          4.0,
+          68.0
+        ],
+        "y": [
+          50.0,
+          85.0
+        ],
+        "xscale": "linear",
+        "yscale": "linear",
+        "xticks": [
+          8,
+          16,
+          32,
+          64
+        ],
+        "yticks": [
+          50,
+          55,
+          60,
+          65,
+          70,
+          75,
+          80,
+          85
+        ]
+      },
+      {
+        "x": [
+          4.0,
+          68.0
+        ],
+        "y": [
+          0.2,
+          0.45
+        ],
+        "xscale": "linear",
+        "yscale": "linear",
+        "xticks": [
+          8,
+          16,
+          32,
+          64
+        ],
+        "yticks": [
+          0.2,
+          0.25,
+          0.3,
+          0.35,
+          0.4,
+          0.45
+        ]
+      },
+      {
+        "x": [
+          4.0,
+          68.0
+        ],
+        "y": [
+          0.0,
+          2200.0
+        ],
+        "xscale": "linear",
+        "yscale": "linear",
+        "xticks": [
+          8,
+          16,
+          32,
+          64
+        ],
+        "yticks": [
+          0,
+          500,
+          1000,
+          1500,
+          2000
+        ]
+      }
+    ],
+    "display_checks": [
+      {
+        "x_pt_per_unit_or_decade": 1.6762500000000007,
+        "x_labels": [
+          "8",
+          "16",
+          "32",
+          "64"
+        ],
+        "x_spacing_pt": [
+          13.41,
+          26.82,
+          53.64
+        ],
+        "y_pt_per_unit_or_decade": 3.332571428571432,
+        "y_labels": [
+          "50",
+          "55",
+          "60",
+          "65",
+          "70",
+          "75",
+          "80",
+          "85"
+        ],
+        "y_spacing_pt": [
+          16.66286,
+          16.66286,
+          16.66286,
+          16.66286,
+          16.66286,
+          16.66286,
+          16.66286
+        ]
+      },
+      {
+        "x_pt_per_unit_or_decade": 1.6200000000000008,
+        "x_labels": [
+          "8",
+          "16",
+          "32",
+          "64"
+        ],
+        "x_spacing_pt": [
+          12.96,
+          25.92,
+          51.84
+        ],
+        "y_pt_per_unit_or_decade": 466.5599999999999,
+        "y_labels": [
+          "0.20",
+          "0.25",
+          "0.30",
+          "0.35",
+          "0.40",
+          "0.45"
+        ],
+        "y_spacing_pt": [
+          23.328,
+          23.328,
+          23.328,
+          23.328,
+          23.328
+        ]
+      },
+      {
+        "x_pt_per_unit_or_decade": 1.6031250000000001,
+        "x_labels": [
+          "8",
+          "16",
+          "32",
+          "64"
+        ],
+        "x_spacing_pt": [
+          12.825,
+          25.65,
+          51.3
+        ],
+        "y_pt_per_unit_or_decade": 0.05301818181818182,
+        "y_labels": [
+          "0",
+          "500",
+          "1000",
+          "1500",
+          "2000"
+        ],
+        "y_spacing_pt": [
+          26.50909,
+          26.50909,
+          26.50909,
+          26.50909
+        ]
+      }
+    ],
+    "png_sha256": "ba3c69f9d11b7d7bc3b276779e3eadcfaf183b4df52dab5723506e7241098302",
+    "png_identical": true,
+    "pdf_sha256": "bb0a6db16514113acbebe6fe2778b9bacf1b41a5348fa75a2c3b05ae819a6c99",
+    "pdf_identical": true,
+    "embedded": "word/media/image4.png"
+  },
+  "Fig5": {
+    "axes": 2,
+    "image_layers": 0,
+    "lines": 29,
+    "collections": 48,
+    "patches": 0,
+    "text_objects": 292,
+    "limits": [
+      {
+        "x": [
+          1.0,
+          1000.0
+        ],
+        "y": [
+          74.0,
+          92.0
+        ],
+        "xscale": "log",
+        "yscale": "linear",
+        "xticks": [
+          1,
+          10,
+          100,
+          1000
+        ],
+        "yticks": [
+          74,
+          76,
+          78,
+          80,
+          82,
+          84,
+          86,
+          88,
+          90,
+          92
+        ]
+      },
+      {
+        "x": [
+          100.0,
+          300000.0
+        ],
+        "y": [
+          0.0,
+          5.0
+        ],
+        "xscale": "log",
+        "yscale": "linear",
+        "xticks": [
+          100,
+          1000,
+          10000,
+          100000
+        ],
+        "yticks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "display_checks": [
+      {
+        "x_pt_per_unit_or_decade": 61.91999999999998,
+        "x_labels": [
+          "1",
+          "10",
+          "100",
+          "1,000"
+        ],
+        "x_spacing_pt": [
+          61.92,
+          61.92,
+          61.92
+        ],
+        "y_pt_per_unit_or_decade": 9.080000000000013,
+        "y_labels": [
+          "74",
+          "76",
+          "78",
+          "80",
+          "82",
+          "84",
+          "86",
+          "88",
+          "90",
+          "92"
+        ],
+        "y_spacing_pt": [
+          18.16,
+          18.16,
+          18.16,
+          18.16,
+          18.16,
+          18.16,
+          18.16,
+          18.16,
+          18.16
+        ]
+      },
+      {
+        "x_pt_per_unit_or_decade": 52.80230010696085,
+        "x_labels": [
+          "100",
+          "1,000",
+          "10,000",
+          "100,000"
+        ],
+        "x_spacing_pt": [
+          52.8023,
+          52.8023,
+          52.8023
+        ],
+        "y_pt_per_unit_or_decade": 32.688,
+        "y_labels": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "y_spacing_pt": [
+          32.688,
+          32.688,
+          32.688,
+          32.688,
+          32.688
+        ]
+      }
+    ],
+    "png_sha256": "b5a80eae61e1fc2b29fed7743d5e28cf0fb99f199c0bddf7fb52a15890039c26",
+    "png_identical": true,
+    "pdf_sha256": "027061fa581eb0028a1fa303b7d91731e5b414d1d57b653aa1118b257fcae544",
+    "pdf_identical": true,
+    "embedded": "word/media/image5.png"
+  },
+  "Fig6": {
+    "axes": 4,
+    "image_layers": 0,
+    "lines": 6,
+    "collections": 0,
+    "patches": 21,
+    "text_objects": 189,
+    "limits": [
+      {
+        "x": [
+          -0.35,
+          10.35
+        ],
+        "y": [
+          0.0001,
+          1.0
+        ],
+        "xscale": "linear",
+        "yscale": "log",
+        "xticks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "yticks": [
+          0.0001,
+          0.001,
+          0.01,
+          0.1,
+          1.0
+        ]
+      },
+      {
+        "x": [
+          -0.54,
+          5.59
+        ],
+        "y": [
+          0.0,
+          70.0
+        ],
+        "xscale": "linear",
+        "yscale": "linear",
+        "xticks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "yticks": [
+          0,
+          10,
+          20,
+          30,
+          40,
+          50,
+          60,
+          70
+        ]
+      },
+      {
+        "x": [
+          0.0,
+          2.85
+        ],
+        "y": [
+          0.0,
+          1.474
+        ],
+        "xscale": "linear",
+        "yscale": "linear",
+        "xticks": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0,
+          2.5,
+          3.0
+        ],
+        "yticks": [
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          1.0,
+          1.25,
+          1.5
+        ]
+      },
+      {
+        "x": [
+          0.0,
+          35.0
+        ],
+        "y": [
+          3.55,
+          -0.55
+        ],
+        "xscale": "linear",
+        "yscale": "linear",
+        "xticks": [
+          0,
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "yticks": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "display_checks": [
+      {
+        "x_pt_per_unit_or_decade": 15.577570093457947,
+        "x_labels": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "x_spacing_pt": [
+          15.57757,
+          15.57757,
+          15.57757,
+          15.57757,
+          15.57757,
+          15.57757,
+          15.57757,
+          15.57757,
+          15.57757,
+          15.57757
+        ],
+        "y_pt_per_unit_or_decade": 29.610000000000003,
+        "y_labels": [
+          "$10^{-4}$",
+          "$10^{-3}$",
+          "$10^{-2}$",
+          "$10^{-1}$",
+          "$10^{0}$"
+        ],
+        "y_spacing_pt": [
+          29.61,
+          29.61,
+          29.61,
+          29.61
+        ]
+      },
+      {
+        "x_pt_per_unit_or_decade": 30.94942903752037,
+        "x_labels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "\u22655",
+          "No path"
+        ],
+        "x_spacing_pt": [
+          30.94943,
+          30.94943,
+          30.94943,
+          30.94943,
+          30.94943
+        ],
+        "y_pt_per_unit_or_decade": 1.6919999999999984,
+        "y_labels": [
+          "0",
+          "10",
+          "20",
+          "30",
+          "40",
+          "50",
+          "60",
+          "70"
+        ],
+        "y_spacing_pt": [
+          16.92,
+          16.92,
+          16.92,
+          16.92,
+          16.92,
+          16.92,
+          16.92
+        ]
+      },
+      {
+        "type": "schematic"
+      },
+      {
+        "x_pt_per_unit_or_decade": 4.453714285714284,
+        "x_labels": [
+          "0",
+          "5",
+          "10",
+          "15",
+          "20",
+          "25",
+          "30",
+          "35"
+        ],
+        "x_spacing_pt": [
+          22.26857,
+          22.26857,
+          22.26857,
+          22.26857,
+          22.26857,
+          22.26857,
+          22.26857
+        ],
+        "y_pt_per_unit_or_decade": 20.37073170731708,
+        "y_labels": [
+          "Features",
+          "+ Attention",
+          "+ DB-PSGF",
+          "Fusion"
+        ],
+        "y_spacing_pt": [
+          20.37073,
+          20.37073,
+          20.37073
+        ]
+      }
+    ],
+    "png_sha256": "ab20dcf5471384458923159ce4b15f29b977f40d30c660a0cc57f603a40735c6",
+    "png_identical": true,
+    "pdf_sha256": "8e63121e1bf87d9d82066a47f6a857e7492c745071f2aef2ecb40deccc8ca788",
+    "pdf_identical": true,
+    "embedded": "word/media/image6.png"
+  },
+  "Fig7": {
+    "axes": 8,
+    "image_layers": 0,
+    "lines": 16,
+    "collections": 8,
+    "patches": 0,
+    "text_objects": 176,
+    "limits": [
+      {
+        "x": [
+          -75.0,
+          75.0
+        ],
+        "y": [
+          -75.0,
+          75.0
+        ],
+        "xscale": "linear",
+        "yscale": "linear",
+        "xticks": [
+          -50,
+          0,
+          50
+        ],
+        "yticks": [
+          -50,
+          0,
+          50
+        ]
+      },
+      {
+        "x": [
+          -75.0,
+          75.0
+        ],
+        "y": [
+          -75.0,
+          75.0
+        ],
+        "xscale": "linear",
+        "yscale": "linear",
+        "xticks": [
+          -50,
+          0,
+          50
+        ],
+        "yticks": [
+          -50,
+          0,
+          50
+        ]
+      },
+      {
+        "x": [
+          -75.0,
+          75.0
+        ],
+        "y": [
+          -75.0,
+          75.0
+        ],
+        "xscale": "linear",
+        "yscale": "linear",
+        "xticks": [
+          -50,
+          0,
+          50
+        ],
+        "yticks": [
+          -50,
+          0,
+          50
+        ]
+      },
+      {
+        "x": [
+          -75.0,
+          75.0
+        ],
+        "y": [
+          -75.0,
+          75.0
+        ],
+        "xscale": "linear",
+        "yscale": "linear",
+        "xticks": [
+          -50,
+          0,
+          50
+        ],
+        "yticks": [
+          -50,
+          0,
+          50
+        ]
+      },
+      {
+        "x": [
+          -75.0,
+          75.0
+        ],
+        "y": [
+          -75.0,
+          75.0
+        ],
+        "xscale": "linear",
+        "yscale": "linear",
+        "xticks": [
+          -50,
+          0,
+          50
+        ],
+        "yticks": [
+          -50,
+          0,
+          50
+        ]
+      },
+      {
+        "x": [
+          -75.0,
+          75.0
+        ],
+        "y": [
+          -75.0,
+          75.0
+        ],
+        "xscale": "linear",
+        "yscale": "linear",
+        "xticks": [
+          -50,
+          0,
+          50
+        ],
+        "yticks": [
+          -50,
+          0,
+          50
+        ]
+      },
+      {
+        "x": [
+          -75.0,
+          75.0
+        ],
+        "y": [
+          -75.0,
+          75.0
+        ],
+        "xscale": "linear",
+        "yscale": "linear",
+        "xticks": [
+          -50,
+          0,
+          50
+        ],
+        "yticks": [
+          -50,
+          0,
+          50
+        ]
+      },
+      {
+        "x": [
+          -75.0,
+          75.0
+        ],
+        "y": [
+          -75.0,
+          75.0
+        ],
+        "xscale": "linear",
+        "yscale": "linear",
+        "xticks": [
+          -50,
+          0,
+          50
+        ],
+        "yticks": [
+          -50,
+          0,
+          50
+        ]
+      }
+    ],
+    "display_checks": [
+      {
+        "x_pt_per_unit_or_decade": 0.5817599999999999,
+        "x_labels": [
+          "\u221250",
+          "0",
+          "50"
+        ],
+        "x_spacing_pt": [
+          29.088,
+          29.088
+        ],
+        "y_pt_per_unit_or_decade": 0.5817599999999999,
+        "y_labels": [
+          "\u221250",
+          "0",
+          "50"
+        ],
+        "y_spacing_pt": [
+          29.088,
+          29.088
+        ]
+      },
+      {
+        "x_pt_per_unit_or_decade": 0.5817599999999999,
+        "x_labels": [
+          "\u221250",
+          "0",
+          "50"
+        ],
+        "x_spacing_pt": [
+          29.088,
+          29.088
+        ],
+        "y_pt_per_unit_or_decade": 0.5817599999999999,
+        "y_labels": [
+          "\u221250",
+          "0",
+          "50"
+        ],
+        "y_spacing_pt": [
+          29.088,
+          29.088
+        ]
+      },
+      {
+        "x_pt_per_unit_or_decade": 0.5817599999999999,
+        "x_labels": [
+          "\u221250",
+          "0",
+          "50"
+        ],
+        "x_spacing_pt": [
+          29.088,
+          29.088
+        ],
+        "y_pt_per_unit_or_decade": 0.5817599999999999,
+        "y_labels": [
+          "\u221250",
+          "0",
+          "50"
+        ],
+        "y_spacing_pt": [
+          29.088,
+          29.088
+        ]
+      },
+      {
+        "x_pt_per_unit_or_decade": 0.5817599999999999,
+        "x_labels": [
+          "\u221250",
+          "0",
+          "50"
+        ],
+        "x_spacing_pt": [
+          29.088,
+          29.088
+        ],
+        "y_pt_per_unit_or_decade": 0.5817599999999999,
+        "y_labels": [
+          "\u221250",
+          "0",
+          "50"
+        ],
+        "y_spacing_pt": [
+          29.088,
+          29.088
+        ]
+      },
+      {
+        "x_pt_per_unit_or_decade": 0.5817599999999999,
+        "x_labels": [
+          "\u221250",
+          "0",
+          "50"
+        ],
+        "x_spacing_pt": [
+          29.088,
+          29.088
+        ],
+        "y_pt_per_unit_or_decade": 0.5817599999999999,
+        "y_labels": [
+          "\u221250",
+          "0",
+          "50"
+        ],
+        "y_spacing_pt": [
+          29.088,
+          29.088
+        ]
+      },
+      {
+        "x_pt_per_unit_or_decade": 0.5817599999999999,
+        "x_labels": [
+          "\u221250",
+          "0",
+          "50"
+        ],
+        "x_spacing_pt": [
+          29.088,
+          29.088
+        ],
+        "y_pt_per_unit_or_decade": 0.5817599999999999,
+        "y_labels": [
+          "\u221250",
+          "0",
+          "50"
+        ],
+        "y_spacing_pt": [
+          29.088,
+          29.088
+        ]
+      },
+      {
+        "x_pt_per_unit_or_decade": 0.5817599999999999,
+        "x_labels": [
+          "\u221250",
+          "0",
+          "50"
+        ],
+        "x_spacing_pt": [
+          29.088,
+          29.088
+        ],
+        "y_pt_per_unit_or_decade": 0.5817599999999999,
+        "y_labels": [
+          "\u221250",
+          "0",
+          "50"
+        ],
+        "y_spacing_pt": [
+          29.088,
+          29.088
+        ]
+      },
+      {
+        "x_pt_per_unit_or_decade": 0.5817599999999999,
+        "x_labels": [
+          "\u221250",
+          "0",
+          "50"
+        ],
+        "x_spacing_pt": [
+          29.088,
+          29.088
+        ],
+        "y_pt_per_unit_or_decade": 0.5817599999999999,
+        "y_labels": [
+          "\u221250",
+          "0",
+          "50"
+        ],
+        "y_spacing_pt": [
+          29.088,
+          29.088
+        ]
+      }
+    ],
+    "png_sha256": "0f6e9475ae636baffe2f3cd94941e0ac9119d05a2c8f058b98272f7ee3eefe7b",
+    "png_identical": true,
+    "pdf_sha256": "190ebeee64ad25f37f75b513aa11b7987d458ee723c183bd8c2ca5bb01f24ca1",
+    "pdf_identical": true,
+    "embedded": "word/media/image7.png"
+  },
+  "Fig8": {
+    "axes": 2,
+    "image_layers": 0,
+    "lines": 8,
+    "collections": 4,
+    "patches": 12,
+    "text_objects": 64,
+    "limits": [
+      {
+        "x": [
+          -0.48,
+          2.48
+        ],
+        "y": [
+          0.0,
+          1.0
+        ],
+        "xscale": "linear",
+        "yscale": "linear",
+        "xticks": [
+          0,
+          1,
+          2
+        ],
+        "yticks": [
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ]
+      },
+      {
+        "x": [
+          -0.48,
+          2.48
+        ],
+        "y": [
+          0.0,
+          1.0
+        ],
+        "xscale": "linear",
+        "yscale": "linear",
+        "xticks": [
+          0,
+          1,
+          2
+        ],
+        "yticks": [
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ]
+      }
+    ],
+    "display_checks": [
+      {
+        "x_pt_per_unit_or_decade": 60.68918918918918,
+        "x_labels": [
+          "PAP",
+          "PCP",
+          "PSP"
+        ],
+        "x_spacing_pt": [
+          60.68919,
+          60.68919
+        ],
+        "y_pt_per_unit_or_decade": 124.56,
+        "y_labels": [
+          "0.00",
+          "0.25",
+          "0.50",
+          "0.75",
+          "1.00"
+        ],
+        "y_spacing_pt": [
+          31.14,
+          31.14,
+          31.14,
+          31.14
+        ]
+      },
+      {
+        "x_pt_per_unit_or_decade": 60.6891891891892,
+        "x_labels": [
+          "APA",
+          "APTPA",
+          "APVPA"
+        ],
+        "x_spacing_pt": [
+          60.68919,
+          60.68919
+        ],
+        "y_pt_per_unit_or_decade": 124.56,
+        "y_labels": [
+          "0.00",
+          "0.25",
+          "0.50",
+          "0.75",
+          "1.00"
+        ],
+        "y_spacing_pt": [
+          31.14,
+          31.14,
+          31.14,
+          31.14
+        ]
+      }
+    ],
+    "png_sha256": "4f2a1d8648a3cdf9fd7adb9653b7198924b510249f154f7b0d3f73d54538e2d5",
+    "png_identical": true,
+    "pdf_sha256": "c35ee8371a3ddc13e2d10e884626421d2ad7af297923f516b6db33cb1b2dd846",
+    "pdf_identical": true,
+    "embedded": "word/media/image8.png"
+  }
+}

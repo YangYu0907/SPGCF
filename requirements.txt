@@ -1,0 +1,10 @@
+# Python 3.11. The reference runs used the PyTorch CPU wheel.
+-r plotting/requirements.txt
+torch==2.12.0
+torch-geometric==2.8.1
+scipy==1.17.1
+pandas==3.0.3
+scikit-learn==1.8.0
+threadpoolctl==3.6.0
+networkx==3.6.1
+psutil==7.2.2

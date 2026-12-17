@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.npz binary
+
+# These archived inputs have byte-level checksums.
+plotting/** -text
+config/low_label_masks.json -text
+tools/dataset_digest.json -text

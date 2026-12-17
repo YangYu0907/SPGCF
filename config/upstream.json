@@ -1,0 +1,67 @@
+{
+  "LINKX": {
+    "repo": "https://github.com/CUAI/Non-Homophily-Large-Scale",
+    "commit": "82f8f05c5c3ec16bd5b505cc7ad62ab5e09051e6",
+    "files": {
+      "models.py": "fccd0105234e9320e78d4937d2728fde97fbf956dc8f974e44f21a4b0d2f7262"
+    }
+  },
+  "ACMGCN": {
+    "repo": "https://github.com/SitaoLuan/ACM-GNN",
+    "commit": "75b4853f29b2ce0844283e4a64c4b1120feb295c",
+    "files": {
+      "ACM-Pytorch/models/layers.py": "db6fe8b9c767036dab3db0a60c3d39a522a68a2d5ed233a662051f363c72cebc"
+    }
+  },
+  "GloGNN": {
+    "repo": "https://github.com/RecklessRonan/GloGNN",
+    "commit": "b3a51322f6ff9a775617da43d59bcf0a712b0d44",
+    "files": {
+      "large-scale/models.py": "3d0f9d770d2e1ed038083e192084cedc202a25d3fa676fddeccb3d02f9e514d4"
+    }
+  },
+  "DirGNN": {
+    "repo": "https://github.com/emalgorithm/directed-graph-neural-network",
+    "commit": "7ba9255c53ff7bc6adc9ae24e5fc2648f29167c8",
+    "files": {
+      "src/model.py": "58244b3797d3454d7046f233f43b2cdd891386886887c473da5ec780358034d5"
+    }
+  },
+  "LSGNN": {
+    "repo": "https://github.com/draym28/LSGNN",
+    "commit": "0175ad7b51c99b06d283dff0bd53e959f0a218ff",
+    "files": {
+      "v2/model.py": "482d6ef916b16c472fd19b39d1c41ef19de5218ccabb911e5644cb3298daa3a1"
+    }
+  },
+  "SGFormer": {
+    "repo": "https://github.com/qitianwu/SGFormer",
+    "commit": "87d36a9b90174569f47531d3f17ea882b84b9626",
+    "files": {
+      "medium/models.py": "07b89316c8c237a0527c5ab66e8301ee51fb3eda2112eeb02d69eac41fe04224",
+      "medium/ours.py": "cc1545c3abaa01169c892045c2db03dc11d0d5156755d0d8a784c26fcdf1eb8e"
+    }
+  },
+  "Polynormer": {
+    "repo": "https://github.com/cornell-zhang/Polynormer",
+    "commit": "fc8c276c9c5dfbd616d83f65338a3392188a5e08",
+    "files": {
+      "model.py": "9b4e533f46ae7f91a23a552f88bbb47a01359e224b53996cf1a68c10a865f6a8"
+    }
+  },
+  "GRACE": {
+    "repo": "https://github.com/CRIPAC-DIG/GRACE",
+    "commit": "b3b5ac3fcbaabbb50e8bd69a075b46cd82a50378",
+    "files": {
+      "model.py": "8d3eec71be52e22f503078593a7f7a3fdbbc36acd8e1f57a5041eea69812aabf"
+    }
+  },
+  "PolyGCL": {
+    "repo": "https://github.com/ChenJY-Count/PolyGCL",
+    "commit": "ec246bc176d0a0a8978461be13d70a32a8aedadd",
+    "files": {
+      "ChebnetII_pro.py": "53bab9f66948a916c04de45b1be7dec555d2564ff403be57eba5da66b493eeac",
+      "model.py": "8ed1ef7c9f52cbecf65b5b2cf56118ff6e364249bc91a61b55b0590a8afad1e2"
+    }
+  }
+}

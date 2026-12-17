@@ -1,0 +1,9 @@
+{
+  "work/abl.json": "22bc44624525e3db254c34ef0f6e5499f85aa4dc70fbbc8db61c08097dcfe731",
+  "work/case.json": "46ed815d89d8a5c566a4c3060c8b30028259536550dc92c5635dcecd67acd0af",
+  "work/embedding.json": "e3ce2398a090b4bc37d6f06b7fda32ce3ea6671e6a0f32ef563973757389caa0",
+  "work/embedding.npz": "5986f0d13efbb0b9d9c338a18f13feb529cb78fbf6fe9fef8c9bfe7de8296147",
+  "work/figure_data.json": "70f83fab32c36b8429ef0544e0e32d7519ceaa3b4ecbd628c1d758f478f023ba",
+  "work/graphs.py": "8bef6f926cb4ca7dbdcc9468dc68bee8a67aa2c48f607a6fe7f2a756f5d85816",
+  "work/plotting_fonts.py": "9d1251aff147c019418be937aceeebb091067bc9ee6ee8fcfdeaa16df08263d3"
+}
