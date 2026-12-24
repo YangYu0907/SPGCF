@@ -1,0 +1,6 @@
+﻿Graph,Order profile,Dual basis (%),Single family (%)
+CiteSeer,Linear,76.66 ± 1.19,76.93 ± 1.71
+CiteSeer,Constant,76.66 ± 1.19,77.09 ± 1.63
+Cora,Linear,88.21 ± 1.25,88.27 ± 1.17
+Cora,Constant,88.21 ± 1.25,88.27 ± 1.17
+Cora,Reciprocal,88.21 ± 1.25,88.27 ± 1.17

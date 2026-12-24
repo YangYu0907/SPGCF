@@ -1,0 +1,46 @@
+﻿Article label,Archive label,Path within data package or note,Vector figure in code archive,Caption
+Figure 1,Figure 1,Conceptual diagram. See paper/framework/draw_framework.py in the code archive.,paper/framework/fig1.pdf,SPGCF aligns spectral and local scores at each node. Validation selects one weight shared across nodes.
+Figure 2,Figure 2,paper/figures/Fig2_ranks.csv,paper/figures/Fig2.pdf,Mean test ranks and Nemenyi critical differences in the two panels.
+Figure 3,Figure 4,"paper/figures/Fig4_depth.csv, paper/figures/Fig4_pairs.csv",paper/figures/Fig4.pdf,"Test accuracy, residual contribution, representation Rayleigh quotients and terminal Dirichlet energy across six propagation depths."
+Table 1,Table 3,paper/tables/Table_3.csv,,Test results and leading external methods with complete splits for each graph.
+Table 2,Table 4,paper/tables/Table_4.csv,,Test scores on the twelve single-relation graphs shared by the spectral and directional comparisons.
+Table 3,Table 5,paper/tables/Table_5.csv,,Graph-level paired tests and rank comparisons against SPGCF within each panel.
+Table 4,Table 7,paper/tables/Table_7.csv,,"Paired test differences (full minus ablation, pp) and split wins, ties and losses."
+Table 5,Table C7,paper/supplement/tables/C7.csv,,Test accuracy (%) at fixed checkpoints and the paired effect of validation weighting.
+Figure S1,Figure 3,paper/figures/Fig3_paired_effects.csv,paper/figures/Fig3.pdf,Paired test differences between SPGCF and each applicable ablation across ten splits.
+Figure S2,Figure 5,"paper/figures/Fig5_pairs.csv, paper/figures/Fig5_validation.csv",paper/figures/Fig5.pdf,Low-label validation scores across twelve graphs and the effect of projection standardization.
+Figure S3,Figure 6,paper/figures/Fig6_noise.csv,paper/figures/Fig6.pdf,Validation accuracy and edge detection. Whiskers give the range over three perturbation seeds.
+Figure S4,Figure 7,paper/figures/Fig7_cost.csv,paper/figures/Fig7.pdf,"CPU time, parameter count and peak memory across fourteen graphs."
+Table S1,Table 1,Notation only. See the supplementary material for typeset definitions.,,"Graph inputs, propagation operators and prediction variables."
+Table S2,Table 2,paper/tables/Table_2.csv,,"Graph structure, training-edge homophily and labeled nodes by partition."
+Table S3,Table 6,paper/tables/Table_6.csv,,Test accuracy on heterogeneous information networks over ten stratified partitions.
+Table S4,Table 8,paper/tables/Table_8.csv,,Accuracy and per-node terminal energy by depth with and without residuals.
+Table S5,Table 9,paper/tables/Table_9.csv,,Mean SPGCF costs and maximum resident memory by graph.
+Table S6,Table A1,Notation only. See the supplementary material for typeset definitions.,,Indices and quantities used in the two classifiers and the optional contrastive objective.
+Table S7,Table B1,paper/tables/Table_B1.csv,,"Local encoder, directional depth and mixing, directional width, spectral input dropout and mean fusion weight."
+Table S8,Table B2,paper/tables/Table_B2.csv,,Cora test accuracy and computational costs over ten partitions.
+Table S9,Table B3,paper/tables/Table_B3.csv,,CiteSeer test accuracy and computational costs over ten partitions.
+Table S10,Table B4,paper/tables/Table_B4.csv,,PubMed test accuracy and computational costs over ten partitions.
+Table S11,Table B5,paper/tables/Table_B5.csv,,Chameleon test accuracy and computational costs over ten partitions.
+Table S12,Table B6,paper/tables/Table_B6.csv,,Squirrel test accuracy and computational costs over ten partitions.
+Table S13,Table B7,paper/tables/Table_B7.csv,,Actor test accuracy and computational costs over ten partitions.
+Table S14,Table B8,paper/tables/Table_B8.csv,,Cornell test accuracy and computational costs over ten partitions.
+Table S15,Table B9,paper/tables/Table_B9.csv,,Texas test accuracy and computational costs over ten partitions.
+Table S16,Table B10,paper/tables/Table_B10.csv,,Roman-empire test accuracy and computational costs over ten partitions.
+Table S17,Table B11,paper/tables/Table_B11.csv,,Minesweeper test ROC-AUC and computational costs over ten partitions.
+Table S18,Table B12,paper/tables/Table_B12.csv,,Physics test accuracy and computational costs over ten partitions.
+Table S19,Table B13,paper/tables/Table_B13.csv,,ogbn-arxiv test accuracy and computational costs over five seeds.
+Table S20,Table B14,paper/tables/Table_B14.csv,,ACM test accuracy and computational costs over ten partitions.
+Table S21,Table B15,paper/tables/Table_B15.csv,,DBLP test accuracy and computational costs over ten partitions.
+Table S22,Table B16,paper/supplement/tables/B16.csv,,Training and inference costs for seven comparisons under a separate timing protocol.
+Table S23,Table C1,paper/tables/Table_C1.csv,,Mean validation scores over five low-label splits and the paired change from projection standardization.
+Table S24,Table C2,paper/tables/Table_C2.csv,,Validation accuracy and edge-detection scores averaged over three perturbation seeds.
+Table S25,Table C3,paper/tables/Table_C3.csv,,Normalized absolute filter response at node 1422 by shortest-path distance on CiteSeer.
+Table S26,Table C4,paper/tables/Table_C4.csv,,Validation scores at fixed spectral order ten with five or ten local propagation steps.
+Table S27,Table C5,paper/tables/Table_C5.csv,,Complete ten-split comparisons of single-family score filters with the dual-basis classifier.
+Table S28,Table C6,paper/supplement/tables/C6.csv,,Test accuracy (%) over ten splits with the filter mixture learned or fixed at either endpoint.
+Table S29,Table C8,paper/supplement/tables/C8.csv,,Mean test scores (%) over five low-label splits. Minesweeper uses ROC-AUC and all other graphs use accuracy.
+Table S30,Table C9,paper/supplement/tables/C9.csv,,Test accuracy (%) on split zero. The last column reports the paired difference in percentage points.
+Table S31,Table S31,statistics/results/Table_S31.csv,,Paired score differences and signed-rank intervals in percentage points.
+Table S32,Table S32,statistics/results/Table_S32.csv,,Bayesian signed-rank comparison of SPGCF and LSGNN at two margins.
+Table S33,Table S33,statistics/results/Table_S33.csv,,Refitted ablation contrasts by encoder route and input symmetry.

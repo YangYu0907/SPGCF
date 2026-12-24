@@ -1,0 +1,6 @@
+Grouping,Subset,Graphs,Filter Δ,Positive,RFA Δ,Positive
+Encoder route,Low-pass,2,−0.314,0,+0.127,1
+Encoder route,Multiscale,3,+0.023,2,−0.059,1
+Encoder route,Directional,7,+0.365,6,+0.540,7
+Asymmetric input,Yes,5,+0.524,5,+0.654,5
+Asymmetric input,No,7,−0.089,3,+0.084,4

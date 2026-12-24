@@ -4,6 +4,10 @@
 
 [Download the complete code and results package](SPGCF-GitHub.zip)
 
+[Research data and supplementary statistical analyses](Research-Data/) · [Download the data ZIP](Research-Data/06_Research_Data.zip)
+
+The data release includes the article index, Python scripts and numerical results for Tables S31–S33.
+
 The archive contains the model, training and evaluation scripts, experiment configurations, baseline adapters, split-level results, the revised analyses and Python code for all seven figures and 33 numerical tables. The original repository files remain available in the parent directory.
 
 ## Getting started

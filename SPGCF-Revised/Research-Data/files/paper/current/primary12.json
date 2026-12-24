@@ -1,0 +1,250 @@
+{
+  "n_graphs": 12,
+  "methods": [
+    "SPGCF",
+    "LSGNN",
+    "Dir-GNN",
+    "GPFN"
+  ],
+  "scipy": "1.17.1",
+  "ranks": {
+    "cora": {
+      "SPGCF": 1.0,
+      "LSGNN": 3.0,
+      "Dir-GNN": 4.0,
+      "GPFN": 2.0
+    },
+    "citeseer": {
+      "SPGCF": 1.0,
+      "LSGNN": 3.0,
+      "Dir-GNN": 4.0,
+      "GPFN": 2.0
+    },
+    "pubmed": {
+      "SPGCF": 2.0,
+      "LSGNN": 1.0,
+      "Dir-GNN": 4.0,
+      "GPFN": 3.0
+    },
+    "chameleon": {
+      "SPGCF": 1.0,
+      "LSGNN": 3.0,
+      "Dir-GNN": 2.0,
+      "GPFN": 4.0
+    },
+    "squirrel": {
+      "SPGCF": 2.0,
+      "LSGNN": 3.0,
+      "Dir-GNN": 1.0,
+      "GPFN": 4.0
+    },
+    "actor": {
+      "SPGCF": 2.0,
+      "LSGNN": 1.0,
+      "Dir-GNN": 4.0,
+      "GPFN": 3.0
+    },
+    "cornell": {
+      "SPGCF": 1.0,
+      "LSGNN": 2.0,
+      "Dir-GNN": 3.0,
+      "GPFN": 4.0
+    },
+    "texas": {
+      "SPGCF": 2.0,
+      "LSGNN": 1.0,
+      "Dir-GNN": 4.0,
+      "GPFN": 3.0
+    },
+    "roman_empire": {
+      "SPGCF": 1.0,
+      "LSGNN": 3.0,
+      "Dir-GNN": 2.0,
+      "GPFN": 4.0
+    },
+    "minesweeper": {
+      "SPGCF": 1.0,
+      "LSGNN": 2.0,
+      "Dir-GNN": 3.0,
+      "GPFN": 4.0
+    },
+    "physics": {
+      "SPGCF": 2.0,
+      "LSGNN": 3.0,
+      "Dir-GNN": 4.0,
+      "GPFN": 1.0
+    },
+    "ogbn_arxiv": {
+      "SPGCF": 2.0,
+      "LSGNN": 1.0,
+      "Dir-GNN": 3.0,
+      "GPFN": 4.0
+    }
+  },
+  "average_ranks": {
+    "SPGCF": 1.5,
+    "LSGNN": 2.1666666666666665,
+    "Dir-GNN": 3.1666666666666665,
+    "GPFN": 3.1666666666666665
+  },
+  "friedman": {
+    "chi2": 14.400000000000006,
+    "df": 3,
+    "p": 0.0024082842306471395,
+    "tie_corrected": true,
+    "alpha": 0.05
+  },
+  "nemenyi": {
+    "cd": 1.3539986304310863,
+    "q": 2.569031772546483,
+    "alpha": 0.05,
+    "posthoc_enabled": true,
+    "pairs": [
+      {
+        "methods": [
+          "SPGCF",
+          "LSGNN"
+        ],
+        "gap": 0.6666666666666665,
+        "p_nemenyi": 0.5853691712347624,
+        "reject": false
+      },
+      {
+        "methods": [
+          "SPGCF",
+          "Dir-GNN"
+        ],
+        "gap": 1.6666666666666665,
+        "p_nemenyi": 0.008513967357257846,
+        "reject": true
+      },
+      {
+        "methods": [
+          "SPGCF",
+          "GPFN"
+        ],
+        "gap": 1.6666666666666665,
+        "p_nemenyi": 0.008513967357257846,
+        "reject": true
+      },
+      {
+        "methods": [
+          "LSGNN",
+          "Dir-GNN"
+        ],
+        "gap": 1.0,
+        "p_nemenyi": 0.22910353693815166,
+        "reject": false
+      },
+      {
+        "methods": [
+          "LSGNN",
+          "GPFN"
+        ],
+        "gap": 1.0,
+        "p_nemenyi": 0.22910353693815166,
+        "reject": false
+      },
+      {
+        "methods": [
+          "Dir-GNN",
+          "GPFN"
+        ],
+        "gap": 0.0,
+        "p_nemenyi": 1.0,
+        "reject": false
+      }
+    ]
+  },
+  "wilcoxon": {
+    "LSGNN": {
+      "delta_pp": [
+        0.9657947686,
+        0.5940846507,
+        -0.2408722109,
+        0.5701754386,
+        1.9692603266,
+        -0.3684210526,
+        0.5405405406,
+        -4.5945945946,
+        14.4917049064,
+        4.51591,
+        0.0141340195,
+        -1.0567248935
+      ],
+      "wins": 8,
+      "ties": 0,
+      "losses": 4,
+      "W": 24.0,
+      "n_nonzero": 12,
+      "p_raw": 0.26611328125,
+      "p_holm": 0.26611328125,
+      "marker": ""
+    },
+    "Dir-GNN": {
+      "delta_pp": [
+        5.6740442656,
+        2.2671256162,
+        4.6830628804,
+        0.2412280702,
+        -0.0384245917,
+        10.0197368421,
+        20.8108108108,
+        33.7837837838,
+        0.0141193081,
+        21.530845,
+        0.1616351973,
+        3.3936176779
+      ],
+      "wins": 11,
+      "ties": 0,
+      "losses": 1,
+      "W": 2.0,
+      "n_nonzero": 12,
+      "p_raw": 0.00146484375,
+      "p_holm": 0.0029296875,
+      "marker": "**"
+    },
+    "GPFN": {
+      "delta_pp": [
+        0.3822937626,
+        0.5276502918,
+        1.2753549696,
+        27.4122807017,
+        37.944284342,
+        1.5855263158,
+        30.2702702703,
+        24.3243243244,
+        36.10836569,
+        26.282875,
+        -0.2297684196,
+        10.7651791042
+      ],
+      "wins": 11,
+      "ties": 0,
+      "losses": 1,
+      "W": 1.0,
+      "n_nonzero": 12,
+      "p_raw": 0.0009765625,
+      "p_holm": 0.0029296875,
+      "marker": "**"
+    }
+  },
+  "wilcoxon_protocol": "Exact two-sided signed ranks of SPGCF minus baseline graph means in percentage points, zero differences dropped, tied absolute differences receive midranks. Holm family = all SPGCF comparisons in this panel and endpoint. * adjusted p < .05, ** adjusted p < .01.",
+  "graphs": [
+    "cora",
+    "citeseer",
+    "pubmed",
+    "chameleon",
+    "squirrel",
+    "actor",
+    "cornell",
+    "texas",
+    "roman_empire",
+    "minesweeper",
+    "physics",
+    "ogbn_arxiv"
+  ],
+  "endpoint": "test",
+  "alpha": 0.05
+}

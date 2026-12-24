@@ -1,0 +1,7 @@
+Graph,Condition,CE,Naive,HC,HC − Naive
+Cora,Clean,86.117,86.318,85.915,−0.402
+Cora,Addition,85.983,84.507,86.117,+1.610
+Cora,Switches,85.111,84.239,85.446,+1.207
+Chameleon,Clean,80.263,67.982,77.851,+9.868
+Chameleon,Addition,67.251,60.380,67.325,+6.944
+Chameleon,Switches,74.342,66.155,72.880,+6.725

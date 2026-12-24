@@ -1,0 +1,8 @@
+Method,Graph,Fits,Epochs,Epoch (ms),Train (s),Infer. (ms)
+Dir-GNN,CiteSeer,10,307.3,24.79,13.67,18.67
+Dir-GNN,Cornell,10,367.2,1.35,0.76,0.45
+Dir-GNN,Physics,10,486.8,127.65,108.52,93.93
+Dir-GNN,PubMed,10,407.9,55.05,38.99,36.93
+LSGNN,Cornell,10,200.0,1.34,0.42,0.42
+LSGNN,ogbn-arxiv,5,500.0,703.33,440.84,153.43
+LSGNN,Texas,10,200.0,1.46,0.46,0.45
